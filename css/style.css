@@ -174,10 +174,30 @@ body {
 
 
 
-/* ===== Professional Hero Section ===== */
+/* ===== Professional Two-Column Hero Section ===== */
+
+#home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 120px 8% 80px;
+}
+
+.hero-layout {
+    width: 100%;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Introduction */
 
 .hero-content {
-    max-width: 850px;
+    max-width: 700px;
+    text-align: left;
 }
 
 .welcome {
@@ -191,6 +211,7 @@ body {
 #home h1 {
     font-size: 55px;
     margin-bottom: 15px;
+    line-height: 1.2;
 }
 
 #home h1 span {
@@ -201,44 +222,106 @@ body {
     color: #cbd5e1;
     font-size: 23px;
     margin-bottom: 20px;
+    line-height: 1.5;
 }
 
 .hero-description {
-    max-width: 700px;
-    margin: auto;
+    max-width: 650px;
+    margin: 0;
     line-height: 1.8;
     color: #cbd5e1;
+    text-align: left;
 }
+
+/* Hero Buttons */
 
 .hero-buttons {
     display: flex;
-    justify-content: center;
-    gap: 20px;
+    justify-content: flex-start;
+    gap: 15px;
     flex-wrap: wrap;
+    margin-top: 30px;
 }
 
-.btn-outline {
-    background: transparent;
-    border: 2px solid #38bdf8;
-    color: #38bdf8;
+/* Profile Image */
+
+.hero-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.btn-outline:hover {
-    background: #38bdf8;
-    border:2px solid #38bdf8;
-    color: white;
+.profile-image {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 0 35px rgba(56, 189, 248, 0.2);
 }
 
-@media (max-width: 768px) {
+/* Mobile Responsive */
+
+@media (max-width: 900px) {
+
+    #home {
+        padding: 120px 6% 60px;
+    }
+
+    .hero-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-image-container {
+        grid-row: 1;
+    }
+
+    .profile-image {
+        width: 250px;
+        height: 250px;
+    }
+
     #home h1 {
-        font-size: 38px;
+        font-size: 42px;
     }
 
     #home h2 {
-        font-size: 19px;
+        font-size: 20px;
     }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
 }
 
+@media (max-width: 480px) {
+
+    .profile-image {
+        width: 210px;
+        height: 210px;
+    }
+
+    #home h1 {
+        font-size: 34px;
+    }
+
+    #home h2 {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+}
 
 
 /* ===== Resume Button ===== */
@@ -728,5 +811,444 @@ html{
 
     .nav-links.active {
         display: flex;
+    }
+}
+
+
+/* ===== Professional Footer ===== */
+
+.site-footer {
+    background: #020617;
+    border-top: 1px solid #1e293b;
+    padding: 45px 20px 25px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.footer-content h3 {
+    color: #38bdf8;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.footer-content > p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+.footer-content .copyright {
+    border-top: 1px solid #334155;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+@media (max-width: 480px) {
+    .footer-links {
+        gap: 18px;
+    }
+}
+
+
+
+/* ===== 404 Error Page ===== */
+
+.error-section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background: #0f172a;
+}
+
+.error-content {
+    max-width: 650px;
+}
+
+.error-content h1 {
+    font-size: 120px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.error-content h2 {
+    font-size: 32px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.error-content p {
+    color: #cbd5e1;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.error-btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 13px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.error-btn:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 480px) {
+    .error-content h1 {
+        font-size: 85px;
+    }
+
+    .error-content h2 {
+        font-size: 25px;
+    }
+
+    .error-content p {
+        font-size: 15px;
+    }
+}
+
+
+
+/* ===== Skills Section Improvements ===== */
+
+.skill-category {
+    background: #1e293b;
+    padding: 25px;
+    margin: 25px auto;
+    border-radius: 12px;
+    max-width: 1000px;
+    border: 1px solid #334155;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-category:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.12);
+}
+
+.skill-category h3 {
+    color: #38bdf8;
+    margin-bottom: 18px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 12px 20px;
+    border: 1px solid #38bdf8;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.skill:hover {
+    background: #38bdf8;
+    color: #0f172a;
+    transform: translateY(-4px);
+}
+
+
+
+
+/* ===== Projects Section Improvements ===== */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.project {
+    background: #1e293b;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+    border-color: #38bdf8;
+}
+
+.project h3 {
+    color: #38bdf8;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.project p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.tech-stack span {
+    background: #0f172a;
+    color: #38bdf8;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    border: 1px solid #334155;
+}
+
+.project .project-status {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+
+
+/* ===== About Section Improvements ===== */
+
+.about {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.about .card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about .card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.12);
+}
+
+.about .card h3 {
+    color: #38bdf8;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.about .card p,
+.about .card li {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+.goal-list {
+    padding-left: 22px;
+}
+
+.goal-list li {
+    margin-bottom: 10px;
+}
+
+.goal-list li::marker {
+    color: #38bdf8;
+}
+
+
+
+/* ===== Scroll Reveal Animation ===== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Accessibility: Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .reveal.active {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+
+/* ===== Achievements & Awards Section ===== */
+
+.achievements {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.achievement-card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.achievement-card:hover {
+    transform: translateY(-7px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+}
+
+.achievement-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.achievement-card h3 {
+    color: #38bdf8;
+    font-size: 20px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.achievement-date {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.achievement-card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.achievement-card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.achievement-card a:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 480px) {
+    .achievement-card {
+        padding: 22px;
+    }
+}
+
+/* ===== Personal Highlights Section ===== */
+
+.highlights-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 22px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.highlight-card {
+    background: #1e293b;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    text-align: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.highlight-card:hover {
+    transform: translateY(-7px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+}
+
+.highlight-card h3 {
+    color: #38bdf8;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.highlight-card p {
+    color: #cbd5e1;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+@media (max-width: 480px) {
+    .highlights-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .highlight-card {
+        padding: 22px 12px;
+    }
+
+    .highlight-card h3 {
+        font-size: 30px;
+    }
+
+    .highlight-card p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 600px) {
+    .achievements {
+        grid-template-columns: 1fr;
     }
 }
