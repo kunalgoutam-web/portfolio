@@ -25,3 +25,32 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
         menuToggle.setAttribute("aria-label", "Open navigation menu");
     });
 });
+
+
+/* ===== Scroll Reveal Animation ===== */
+
+const revealElements = document.querySelectorAll(
+    "section, .skill-category, .project, .about .card"
+);
+
+revealElements.forEach((element) => {
+    element.classList.add("reveal");
+});
+
+const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("active");
+                observer.unobserve(entry.target);
+            }
+        });
+    },
+    {
+        threshold: 0.12
+    }
+);
+
+revealElements.forEach((element) => {
+    revealObserver.observe(element);
+});
