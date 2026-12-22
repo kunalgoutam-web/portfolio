@@ -975,3 +975,84 @@ footer {
     }
 
 }
+
+
+
+/* ==================================================
+   FEEDBACK SECTION
+================================================== */
+
+.feedback-description {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    text-align: center;
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+.feedback-form {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    background: #0f172a;
+    color: #ffffff;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #94a3b8;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.feedback-form .btn {
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+
+
+/* Feedback form on mobile */
+
+@media (max-width: 480px) {
+
+    .feedback-form {
+        padding: 22px;
+    }
+
+}
