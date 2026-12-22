@@ -1056,3 +1056,30 @@ footer {
     }
 
 }
+
+
+/* ==================================================
+   FEEDBACK FORM STATUS MESSAGES
+================================================== */
+
+#feedback-status {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+.feedback-success {
+    color: #4ade80;
+}
+
+.feedback-error {
+    color: #f87171;
+}
+
+#feedback-submit:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
