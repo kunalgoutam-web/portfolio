@@ -92,3 +92,70 @@ if ("IntersectionObserver" in window) {
     });
 
 }
+
+
+/* ==================================================
+   FEEDBACK FORM SUBMISSION
+================================================== */
+
+const feedbackForm = document.getElementById("feedback-form");
+const feedbackStatus = document.getElementById("feedback-status");
+const feedbackSubmit = document.getElementById("feedback-submit");
+
+if (feedbackForm && feedbackStatus && feedbackSubmit) {
+
+    feedbackForm.addEventListener("submit", async (event) => {
+
+        event.preventDefault();
+
+        feedbackSubmit.disabled = true;
+        feedbackSubmit.textContent = "Sending...";
+
+        feedbackStatus.textContent = "";
+        feedbackStatus.className = "";
+
+        try {
+
+            const response = await fetch(feedbackForm.action, {
+                method: "POST",
+                body: new FormData(feedbackForm),
+                headers: {
+                    "Accept": "application/json"
+                }
+            });
+
+            if (response.ok) {
+
+                feedbackStatus.textContent =
+                    "Thank you! Your feedback has been sent successfully.";
+
+                feedbackStatus.className = "feedback-success";
+
+                feedbackForm.reset();
+
+            } else {
+
+                feedbackStatus.textContent =
+                    "Sorry, something went wrong. Please try again.";
+
+                feedbackStatus.className = "feedback-error";
+
+            }
+
+        } catch (error) {
+
+            feedbackStatus.textContent =
+                "Unable to send feedback. Please check your internet connection.";
+
+            feedbackStatus.className = "feedback-error";
+
+        } finally {
+
+            feedbackSubmit.disabled = false;
+            feedbackSubmit.textContent = "Submit Feedback →";
+
+        }
+
+    });
+
+}
