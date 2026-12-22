@@ -556,11 +556,13 @@
         or experience with my portfolio.
     </p>
 
+
     <form
+        id="feedback-form"
         action="https://formspree.io/f/mjyraqll"
         method="POST"
         class="feedback-form">
-
+    
         <div class="form-group">
             <label for="feedback-name">Full Name</label>
             <input
@@ -571,7 +573,7 @@
                 autocomplete="name"
                 required>
         </div>
-
+    
         <div class="form-group">
             <label for="feedback-email">Email Address</label>
             <input
@@ -582,7 +584,7 @@
                 autocomplete="email"
                 required>
         </div>
-
+    
         <div class="form-group">
             <label for="feedback-message">Your Feedback</label>
             <textarea
@@ -592,11 +594,13 @@
                 placeholder="Write your feedback here..."
                 required></textarea>
         </div>
-
-        <button type="submit" class="btn">
+    
+        <button type="submit" class="btn" id="feedback-submit">
             Submit Feedback →
         </button>
-
+    
+        <p id="feedback-status" role="status" aria-live="polite"></p>
+    
     </form>
 
 </section>
