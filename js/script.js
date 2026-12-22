@@ -94,8 +94,9 @@ if ("IntersectionObserver" in window) {
 }
 
 
+
 /* ==================================================
-   FEEDBACK FORM SUBMISSION
+   FEEDBACK FORM SUBMISSION WITH POPUP
 ================================================== */
 
 const feedbackForm = document.getElementById("feedback-form");
@@ -104,15 +105,27 @@ const feedbackSubmit = document.getElementById("feedback-submit");
 
 if (feedbackForm && feedbackStatus && feedbackSubmit) {
 
+    let feedbackTimer;
+
+    function showFeedbackPopup(message, type) {
+
+        clearTimeout(feedbackTimer);
+
+        feedbackStatus.textContent = message;
+        feedbackStatus.className = type + " show";
+
+        feedbackTimer = setTimeout(() => {
+            feedbackStatus.classList.remove("show");
+        }, 4000);
+
+    }
+
     feedbackForm.addEventListener("submit", async (event) => {
 
         event.preventDefault();
 
         feedbackSubmit.disabled = true;
         feedbackSubmit.textContent = "Sending...";
-
-        feedbackStatus.textContent = "";
-        feedbackStatus.className = "";
 
         try {
 
@@ -126,28 +139,28 @@ if (feedbackForm && feedbackStatus && feedbackSubmit) {
 
             if (response.ok) {
 
-                feedbackStatus.textContent =
-                    "Thank you! Your feedback has been sent successfully.";
-
-                feedbackStatus.className = "feedback-success";
-
                 feedbackForm.reset();
+
+                showFeedbackPopup(
+                    "✓ Feedback sent successfully! Thank you.",
+                    "feedback-success"
+                );
 
             } else {
 
-                feedbackStatus.textContent =
-                    "Sorry, something went wrong. Please try again.";
-
-                feedbackStatus.className = "feedback-error";
+                showFeedbackPopup(
+                    "Sorry! Unable to send feedback. Please try again.",
+                    "feedback-error"
+                );
 
             }
 
         } catch (error) {
 
-            feedbackStatus.textContent =
-                "Unable to send feedback. Please check your internet connection.";
-
-            feedbackStatus.className = "feedback-error";
+            showFeedbackPopup(
+                "Connection error! Please check your internet.",
+                "feedback-error"
+            );
 
         } finally {
 
