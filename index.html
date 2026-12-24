@@ -1,41 +1,62 @@
 <!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Kunal Goutam | Mewar University | AI & ML Portfolio</title>
 
-    <meta name="description" content="Kunal Goutam, B.Tech AI & ML
+    <meta
+      name="description"
+      content="Kunal Goutam, B.Tech AI & ML
     student at Mewar University. Explore my education, achievements,
-    technical skills and projects."> 
+    technical skills and projects."
+    />
 
     <!-- SOCIAL MEDIA SHARING PREVIEW -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Kunal Goutam Portfolio">
-    <meta property="og:title" content="Kunal Goutam | AI & ML Student Portfolio">
-    <meta property="og:description" content="Explore Kunal Goutam's education, achievements, technical skills and projects. B.Tech AI & ML student at Mewar University.">
-    <meta property="og:url" content="https://kunalgoutam-web.github.io/portfolio/">
-    <meta property="og:image" content="https://kunalgoutam-web.github.io/portfolio/images/social-preview.png">
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kunal Goutam Portfolio" />
+    <meta
+      property="og:title"
+      content="Kunal Goutam | AI & ML Student Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Explore Kunal Goutam's education, achievements, technical skills and projects. B.Tech AI & ML student at Mewar University."
+    />
+    <meta
+      property="og:url"
+      content="https://kunalgoutam-web.github.io/portfolio/"
+    />
+    <meta
+      property="og:image"
+      content="https://kunalgoutam-web.github.io/portfolio/images/social-preview.png"
+    />
     <!-- TWITTER / X PREVIEW -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta namege="twitter:title" content="Kunal Goutam | AI & ML Portfolio">
-    <meta name="twitter:description" content="Explore my education, achievements, skills and projects.">
-    <meta name="twitter:image" content="https://kunalgoutam-web.github.io/portfolio/images/social-preview.jpg">
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta namege="twitter:title" content="Kunal Goutam | AI & ML Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Explore my education, achievements, skills and projects."
+    />
+    <meta
+      name="twitter:image"
+      content="https://kunalgoutam-web.github.io/portfolio/images/social-preview.jpg"
+    />
 
-    <meta name="author" content="Kunal Goutam">
+    <meta name="author" content="Kunal Goutam" />
 
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#0f172a" />
 
-    <link rel="canonical" href="https://kunalgoutam-web.github.io/portfolio/">
+    <link rel="canonical" href="https://kunalgoutam-web.github.io/portfolio/" />
 
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css" />
 
     <!-- Person Structured Data for Google SEO -->
     <script type="application/ld+json">
-    {
+      {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Kunal Goutam",
@@ -44,685 +65,574 @@
         "image": "https://kunalgoutam-web.github.io/portfolio/images/profile.jpg",
         "description": "Kunal Goutam is a B.Tech student in Artificial Intelligence and Machine Learning at Mewar University, Rajasthan.",
         "affiliation": {
-            "@type": "CollegeOrUniversity",
-            "name": "Mewar University",
-            "url": "https://www.mewaruniversity.org/"
+          "@type": "CollegeOrUniversity",
+          "name": "Mewar University",
+          "url": "https://www.mewaruniversity.org/"
         },
-        "sameAs": [
-            "https://github.com/kunalgoutam-web"
-        ],
+        "sameAs": ["https://github.com/kunalgoutam-web"],
         "knowsAbout": [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Software Development",
-            "Programming"
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Software Development",
+          "Programming"
         ]
-    }
+      }
     </script>
-</head>
+  </head>
 
-<body>
+  <body>
     <!-- WEBSITE LOADER -->
     <div id="page-loader">
-        <div class="loader-spinner"></div>
-        <p id="loader-message">Loading Portfolio...</p>
+      <div class="loader-spinner"></div>
+      <p id="loader-message">Loading Portfolio...</p>
 
-        <button id="loader-retry" style="display: none;">
-            Try Again
-        </button>
-    </div>  
+      <button id="loader-retry" style="display: none">Try Again</button>
+    </div>
     <nav class="navbar">
+      <div class="logo">Kunal Goutam</div>
 
-        <div class="logo">Kunal Goutam</div>
+      <div class="nav-controls">
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Switch to light mode"
+        >
+          ☀️
+        </button>
 
-        <div class="nav-controls">
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          ☰
+        </button>
+      </div>
 
-            <button id="theme-toggle"
-                class="theme-toggle"
-                aria-label="Switch to light mode">
-                ☀️
-            </button>
-
-            <button class="menu-toggle" id="menu-toggle"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
-                aria-controls="nav-links">
-                ☰
-            </button>
-
-        </div>
-
-        <ul class="nav-links" id="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#achievements">Achievements</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
 
+    <!-- Home / Hero Section -->
+    <main>
+      <header id="home">
+        <div class="hero-layout">
+          <!-- Left Side: Introduction -->
 
+          <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-<!-- Home / Hero Section -->
-<main>
-<header id="home">
+            <h1>Hi, I'm <span>Kunal Goutam</span></h1>
 
-    <div class="hero-layout">
-
-        <!-- Left Side: Introduction -->
-
-        <div class="hero-content">
-
-            <p class="welcome">
-                WELCOME TO MY PORTFOLIO
-            </p>
-
-            <h1>
-                Hi, I'm <span>Kunal Goutam</span>
-            </h1>
-
-            <h2>
-                B.Tech AI & ML Student | Aspiring Software Engineer
-            </h2>
+            <h2>B.Tech AI & ML Student | Aspiring Software Engineer</h2>
 
             <p class="hero-description">
-                I am pursuing a Bachelor of Technology (B.Tech) in
-                Artificial Intelligence and Machine Learning at
-                Mewar University, Rajasthan.
-
-                I am passionate about programming, software development,
-                problem-solving, and emerging technologies. My goal is
-                to build strong technical expertise and develop practical
-                solutions through continuous learning and real-world projects.
+              I am pursuing a Bachelor of Technology (B.Tech) in Artificial
+              Intelligence and Machine Learning at Mewar University, Rajasthan.
+              I am passionate about programming, software development,
+              problem-solving, and emerging technologies. My goal is to build
+              strong technical expertise and develop practical solutions through
+              continuous learning and real-world projects.
             </p>
 
             <div class="hero-buttons">
+              <a href="#projects" class="btn"> Explore My Projects → </a>
 
-                <a href="#projects" class="btn">
-                    Explore My Projects →
-                </a>
+              <a href="#achievements" class="btn"> View My Achievements </a>
 
-                <a href="#achievements" class="btn">
-                    View My Achievements
-                </a>
-
-                <a href="documents/resume.pdf" class="btn" download>
-                    Download Resume ↓
-                </a>
-
+              <a href="documents/resume.pdf" class="btn" download>
+                Download Resume ↓
+              </a>
             </div>
+          </div>
 
-        </div>
+          <!-- Right Side: Profile Photograph -->
 
-        <!-- Right Side: Profile Photograph -->
-
-        <div class="hero-image-container">
-
+          <div class="hero-image-container">
             <img
-                src="images/profile.webp"
-                alt="Kunal Goutam, B.Tech Artificial Intelligence and Machine Learning student at Mewar University"
-                class="profile-image"
-            >
-
+              src="images/profile.webp"
+              alt="Kunal Goutam, B.Tech Artificial Intelligence and Machine Learning student at Mewar University"
+              class="profile-image"
+            />
+          </div>
         </div>
+      </header>
 
-    </div>
+      <!-- Personal Highlights Section -->
 
-</header>
+      <section id="highlights">
+        <h2 class="title">My Highlights</h2>
 
-
-<!-- Personal Highlights Section -->
-
-<section id="highlights">
-
-    <h2 class="title">My Highlights</h2>
-
-    <div class="highlights-container">
-
-        <div class="highlight-card">
+        <div class="highlights-container">
+          <div class="highlight-card">
             <h3>2.5+</h3>
             <p>Years of Teaching Experience</p>
-        </div>
+          </div>
 
-        <div class="highlight-card">
+          <div class="highlight-card">
             <h3>6,000+</h3>
             <p>Students' OMR Evaluations</p>
-        </div>
+          </div>
 
-        <div class="highlight-card">
+          <div class="highlight-card">
             <h3>2</h3>
             <p>University Competition Awards</p>
-        </div>
+          </div>
 
-        <div class="highlight-card">
+          <div class="highlight-card">
             <h3>100%</h3>
             <p>University Scholarship</p>
+          </div>
         </div>
+      </section>
 
-    </div>
+      <section id="about">
+        <h2 class="title">About Me</h2>
 
-</section>
-    
-
-<section id="about">
-
-    <h2 class="title">About Me</h2>
-
-    <div class="about">
-
-        <div class="card">
+        <div class="about">
+          <div class="card">
             <h3>Who Am I?</h3>
 
             <p>
-                I am Kunal Goutam, a Bachelor of Technology (B.Tech)
-                student specializing in Artificial Intelligence and
-                Machine Learning at Mewar University, Rajasthan.
-
-                I am passionate about programming, computer science,
-                software engineering, problem-solving, and emerging
-                technologies.
-
-                Currently, I am developing my technical skills in
-                Python, C, HTML, CSS, Data Structures and Algorithms,
-                and software development. I am focused on strengthening
-                my programming fundamentals and gaining practical
-                experience through real-world projects.
+              I am Kunal Goutam, a Bachelor of Technology (B.Tech) student
+              specializing in Artificial Intelligence and Machine Learning at
+              Mewar University, Rajasthan. I am passionate about programming,
+              computer science, software engineering, problem-solving, and
+              emerging technologies. Currently, I am developing my technical
+              skills in Python, C, HTML, CSS, Data Structures and Algorithms,
+              and software development. I am focused on strengthening my
+              programming fundamentals and gaining practical experience through
+              real-world projects.
             </p>
-        </div>
+          </div>
 
-        <div class="card">
+          <div class="card">
             <h3>My Career Goals</h3>
 
             <ul class="goal-list">
-                <li>Become a skilled Software Engineer.</li>
-                <li>Develop strong problem-solving and DSA skills.</li>
-                <li>Aim for a software engineering career with a 60+ LPA package.</li>
-                <li>Build expertise in Artificial Intelligence and Machine Learning.</li>
-                <li>Develop practical, real-world software projects.</li>
-                <li>Contribute to open-source projects.</li>
-                <li>Aim to pursue M.Tech from IIT Kharagpur.</li>
+              <li>Become a skilled Software Engineer.</li>
+              <li>Develop strong problem-solving and DSA skills.</li>
+              <li>
+                Aim for a software engineering career with a 60+ LPA package.
+              </li>
+              <li>
+                Build expertise in Artificial Intelligence and Machine Learning.
+              </li>
+              <li>Develop practical, real-world software projects.</li>
+              <li>Contribute to open-source projects.</li>
+              <li>Aim to pursue M.Tech from IIT Kharagpur.</li>
             </ul>
+          </div>
         </div>
+      </section>
 
-    </div>
+      <!-- Achievements Section -->
 
-</section>
-
-
-<!-- Achievements Section -->
-
-    <section id="achievements">
-
+      <section id="achievements">
         <h2 class="title">Achievements & Awards</h2>
 
         <div class="achievements">
+          <!-- Achievement 1 -->
+          <div class="achievement-card">
+            <div class="achievement-icon">🎓</div>
 
-            <!-- Achievement 1 -->
-            <div class="achievement-card">
-                <div class="achievement-icon">🎓</div>
+            <h3>100% Scholarship – B.Tech Admission</h3>
 
-                <h3>100% Scholarship – B.Tech Admission</h3>
+            <p class="achievement-date">2025 | Mewar University, Rajasthan</p>
 
-                <p class="achievement-date">
-                    2025 | Mewar University, Rajasthan
-                </p>
+            <p>
+              Awarded a 100% scholarship for admission to the Bachelor of
+              Technology (B.Tech) program in Artificial Intelligence and Machine
+              Learning through the university's online test and interview
+              process, based on its scholarship selection criteria.
+            </p>
+          </div>
 
-                <p>
-                    Awarded a 100% scholarship for admission to the
-                    Bachelor of Technology (B.Tech) program in
-                    Artificial Intelligence and Machine Learning
-                    through the university's online test and interview
-                    process, based on its scholarship selection criteria.
-                </p>
-            </div>
+          <!-- Achievement 2 -->
+          <div class="achievement-card">
+            <div class="achievement-icon">🏆</div>
 
-            <!-- Achievement 2 -->
-            <div class="achievement-card">
+            <h3>1st Position – Chart & Models Competition</h3>
 
-                <div class="achievement-icon">🏆</div>
+            <p class="achievement-date">December 2025 | Mewar University</p>
 
-                <h3>1st Position – Chart & Models Competition</h3>
+            <p>
+              Secured 1st position in the Chart/Models category at Mewar
+              University's Chart, Assignment and Presentation (CAP) Competition
+              2025.
+            </p>
 
-                <p class="achievement-date">
-                    December 2025 | Mewar University
-                </p>
+            <a
+              href="https://www.mewaruniversity.org/Pages/news-detail.aspx?nid=1683"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Official University Announcement →
+            </a>
+          </div>
 
-                <p>
-                    Secured 1st position in the Chart/Models category
-                    at Mewar University's Chart, Assignment and
-                    Presentation (CAP) Competition 2025.
-                </p>
+          <!-- Achievement 3 -->
 
-                <a href="https://www.mewaruniversity.org/Pages/news-detail.aspx?nid=1683"
-                target="_blank"
-                rel="noopener noreferrer">
-                    View Official University Announcement →
-                </a>
+          <div class="achievement-card">
+            <div class="achievement-icon">🥉</div>
 
-            </div>
+            <h3>3rd Position – BIS Awareness Program</h3>
 
-            <!-- Achievement 3 -->
+            <p class="achievement-date">January 2026 | Mewar University</p>
 
-            <div class="achievement-card">
+            <p>
+              Secured 3rd position alongside Loveneesh Kumar in the Bureau of
+              Indian Standards (BIS) Awareness Program and Competition.
+            </p>
 
-                <div class="achievement-icon">🥉</div>
+            <a
+              href="https://www.instagram.com/p/DUAwg7xlXxl/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Event Announcement →
+            </a>
+          </div>
+          <!-- Achievement 4 -->
+          <div class="achievement-card">
+            <div class="achievement-icon">🌟</div>
 
-                <h3>3rd Position – BIS Awareness Program</h3>
+            <h3>District Coordinator – Vidyadhan Scholarship</h3>
 
-                <p class="achievement-date">
-                    January 2026 | Mewar University
-                </p>
+            <p class="achievement-date">2 Years | Deoghar, Jharkhand</p>
 
-                <p>
-                    Secured 3rd position alongside Loveneesh Kumar
-                    in the Bureau of Indian Standards (BIS)
-                    Awareness Program and Competition.
-                </p>
-
-                <a href="https://www.instagram.com/p/DUAwg7xlXxl/"
-                target="_blank"
-                rel="noopener noreferrer">
-                    View Event Announcement →
-                </a>
-
-            </div>
-            <!-- Achievement 4 -->
-            <div class="achievement-card">
-                <div class="achievement-icon">🌟</div>
-
-                <h3>District Coordinator – Vidyadhan Scholarship</h3>
-
-                <p class="achievement-date">
-                    2 Years | Deoghar, Jharkhand
-                </p>
-
-                <p>
-                    Served as a District Coordinator for the Vidyadhan
-                    Scholarship Program in Deoghar for two years,
-                    supporting student coordination and scholarship-related
-                    activities at the district level.
-                </p>
-            </div>
-
+            <p>
+              Served as a District Coordinator for the Vidyadhan Scholarship
+              Program in Deoghar for two years, supporting student coordination
+              and scholarship-related activities at the district level.
+            </p>
+          </div>
         </div>
+      </section>
 
-    </section>
+      <!-- Education Section -->
+      <section id="education">
+        <h2 class="title">Education</h2>
 
-
-<!-- Education Section -->
-<section id="education">
-    <h2 class="title">Education</h2>
-
-    <div class="timeline">
-
-        <!-- Primary Education -->
-        <div class="timeline-item">
+        <div class="timeline">
+          <!-- Primary Education -->
+          <div class="timeline-item">
             <h3>Primary Education (Nursery – Class 8)</h3>
             <h4>Baba Hansdev Mission School</h4>
             <p class="timeline-date">Completed in 2021</p>
-        </div>
+          </div>
 
-        <!-- Class 10 -->
-        <div class="timeline-item">
+          <!-- Class 10 -->
+          <div class="timeline-item">
             <h3>Class 10th – Secondary Education</h3>
             <h4>+2 High School Sarwan | JAC Board</h4>
             <p class="timeline-date">Passed in 2023</p>
             <p>Percentage: 91.6%</p>
-        </div>
+          </div>
 
-        <!-- Class 12 -->
-        <div class="timeline-item">
+          <!-- Class 12 -->
+          <div class="timeline-item">
             <h3>Class 12th – Higher Secondary Education</h3>
             <h4>+2 High School Sarwan | JAC Board</h4>
             <p class="timeline-date">Passed in 2025</p>
             <p>Stream: Science (PCM – Physics, Chemistry and Mathematics)</p>
             <p>Percentage: 83%</p>
-        </div>
+          </div>
 
-        <!-- Graduation -->
-        <div class="timeline-item">
+          <!-- Graduation -->
+          <div class="timeline-item">
             <h3>Graduation - Bachelor of Technology (B.Tech)</h3>
             <h4>Mewar University, Rajasthan</h4>
             <p class="timeline-date">Academic Session: 2025 – 2029</p>
             <p>Specialization: Artificial Intelligence and Machine Learning</p>
             <p>Scholarship: 100%</p>
+          </div>
         </div>
+      </section>
 
-    </div>
-</section>
-
-
-<section id="experience">
-
+      <section id="experience">
         <h2 class="title">Experience</h2>
 
         <div class="timeline">
+          <div class="timeline-item">
+            <h3>Teaching Experience</h3>
+            <p>2.5 years of teaching experience.</p>
+          </div>
 
-            <div class="timeline-item">
-                <h3>Teaching Experience</h3>
-                <p>2.5 years of teaching experience.</p>
-            </div>
+          <div class="timeline-item">
+            <h3>Vidyadhan Scholarship Recipient</h3>
+            <p>
+              Selected for the Vidyadhan Scholarship through its selection
+              process.
+            </p>
+          </div>
 
-            <div class="timeline-item">
-                <h3>Vidyadhan Scholarship Recipient</h3>
-                <p>Selected for the Vidyadhan Scholarship through its selection process.</p>
-            </div>
+          <div class="timeline-item">
+            <h3>District Coordinator – Vidyadhan Scholarship</h3>
+            <p>Served as District Coordinator in Deoghar for two years.</p>
+          </div>
 
-            <div class="timeline-item">
-                <h3>District Coordinator – Vidyadhan Scholarship</h3>
-                <p>Served as District Coordinator in Deoghar for two years.</p>
-            </div>
+          <div class="timeline-item">
+            <h3>University Scholarship</h3>
+            <p>
+              Selected for a 100% scholarship at Mewar University for B.Tech.
+            </p>
+          </div>
 
-            <div class="timeline-item">
-                <h3>University Scholarship</h3>
-                <p>Selected for a 100% scholarship at Mewar University for B.Tech.</p>
-            </div>
+          <div class="timeline-item">
+            <h3>OMR Result Evaluation</h3>
+            <p>
+              Evaluated General Knowledge Quiz examination OMR results involving
+              more than 6,000 students.
+            </p>
+          </div>
 
-            <div class="timeline-item">
-                <h3>OMR Result Evaluation</h3>
-                <p>Evaluated General Knowledge Quiz examination OMR results involving more than 6,000 students.</p>
-            </div>
-
-            <div class="timeline-item">
-                <h3>State-Level Football Participation</h3>
-                <p>Participated in football competitions at the state level.</p>
-            </div>
-
+          <div class="timeline-item">
+            <h3>State-Level Football Participation</h3>
+            <p>Participated in football competitions at the state level.</p>
+          </div>
         </div>
+      </section>
 
-    </section>
+      <section id="skills">
+        <h2 class="title">Technical & Professional Skills</h2>
 
+        <!-- Programming Languages -->
+        <div class="skill-category">
+          <h3>Programming Languages</h3>
 
-
-<section id="skills">
-
-    <h2 class="title">Technical & Professional Skills</h2>
-
-    <!-- Programming Languages -->
-    <div class="skill-category">
-
-        <h3>Programming Languages</h3>
-
-        <div class="skills">
+          <div class="skills">
             <div class="skill">C</div>
             <div class="skill">Python</div>
+          </div>
         </div>
 
-    </div>
+        <!-- Web Development -->
+        <div class="skill-category">
+          <h3>Web Development</h3>
 
-    <!-- Web Development -->
-    <div class="skill-category">
-
-        <h3>Web Development</h3>
-
-        <div class="skills">
+          <div class="skills">
             <div class="skill">HTML5</div>
             <div class="skill">CSS3</div>
             <div class="skill">JavaScript (Learning)</div>
+          </div>
         </div>
 
-    </div>
+        <!-- Computer Science Fundamentals -->
+        <div class="skill-category">
+          <h3>Computer Science Fundamentals</h3>
 
-    <!-- Computer Science Fundamentals -->
-    <div class="skill-category">
-
-        <h3>Computer Science Fundamentals</h3>
-
-        <div class="skills">
+          <div class="skills">
             <div class="skill">Programming Fundamentals</div>
             <div class="skill">Data Structures</div>
             <div class="skill">Problem Solving</div>
+          </div>
         </div>
 
-    </div>
+        <!-- Professional Skills -->
+        <div class="skill-category">
+          <h3>Professional Skills</h3>
 
-    <!-- Professional Skills -->
-    <div class="skill-category">
-
-        <h3>Professional Skills</h3>
-
-        <div class="skills">
+          <div class="skills">
             <div class="skill">Teaching</div>
             <div class="skill">Communication</div>
             <div class="skill">Teamwork</div>
+          </div>
         </div>
+      </section>
 
-    </div>
-
-</section>
-
-
-
-<section id="projects">
-
+      <section id="projects">
         <h2 class="title">My Projects</h2>
 
         <div class="projects">
+          <!-- Project 1 -->
+          <div class="project">
+            <h3>Personal Portfolio Website</h3>
 
-            <!-- Project 1 -->
-            <div class="project">
+            <p>
+              A personal portfolio website developed to showcase my education,
+              skills, projects, and achievements.
+            </p>
 
-                <h3>Personal Portfolio Website</h3>
-
-                <p>
-                    A personal portfolio website developed to showcase my
-                    education, skills, projects, and achievements.
-                </p>
-
-                <div class="tech-stack">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-                <p class="project-status">
-                    Status: In Progress
-                </p>
-
+            <div class="tech-stack">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
             </div>
 
-            <!-- Project 2 -->
-            <div class="project">
+            <p class="project-status">Status: In Progress</p>
+          </div>
 
-                <h3>AI Chatbot</h3>
+          <!-- Project 2 -->
+          <div class="project">
+            <h3>AI Chatbot</h3>
 
-                <p>
-                    A planned chatbot project that will use Python and
-                    Natural Language Processing to understand user queries.
-                </p>
+            <p>
+              A planned chatbot project that will use Python and Natural
+              Language Processing to understand user queries.
+            </p>
 
-                <div class="tech-stack">
-                    <span>Python</span>
-                    <span>NLP</span>
-                </div>
-
-                <p class="project-status">
-                    Status: Planned
-                </p>
-
+            <div class="tech-stack">
+              <span>Python</span>
+              <span>NLP</span>
             </div>
 
-            <!-- Project 3 -->
-            <div class="project">
+            <p class="project-status">Status: Planned</p>
+          </div>
 
-                <h3>Student Management System</h3>
+          <!-- Project 3 -->
+          <div class="project">
+            <h3>Student Management System</h3>
 
-                <p>
-                    A planned application for managing student records,
-                    academic information, and related data.
-                </p>
+            <p>
+              A planned application for managing student records, academic
+              information, and related data.
+            </p>
 
-                <div class="tech-stack">
-                    <span>Python</span>
-                    <span>SQL</span>
-                </div>
-
-                <p class="project-status">
-                    Status: Planned
-                </p>
-
+            <div class="tech-stack">
+              <span>Python</span>
+              <span>SQL</span>
             </div>
 
+            <p class="project-status">Status: Planned</p>
+          </div>
         </div>
+      </section>
 
-    </section>
+      <!-- ===== Feedback Section ===== -->
 
+      <section id="feedback">
+        <h2 class="title">Share Your Feedback</h2>
 
+        <p class="feedback-description">
+          Your feedback is valuable to me. Please share your thoughts,
+          suggestions, or experience with me.
+        </p>
 
-<!-- ===== Feedback Section ===== -->
-
-<section id="feedback">
-
-    <h2 class="title">Share Your Feedback</h2>
-
-    <p class="feedback-description">
-        Your feedback is valuable to me.
-        Please share your thoughts, suggestions,
-        or experience with me.
-    </p>
-
-
-    <form
-        id="feedback-form"
-        action="https://formspree.io/f/mjyraqll"
-        method="POST"
-        class="feedback-form">
-
-        <div class="form-group">
+        <form
+          id="feedback-form"
+          action="https://formspree.io/f/mjyraqll"
+          method="POST"
+          class="feedback-form"
+        >
+          <div class="form-group">
             <label for="feedback-name">Full Name</label>
             <input
-                type="text"
-                id="feedback-name"
-                name="name"
-                placeholder="Enter your full name"
-                autocomplete="name"
-                required>
-        </div>
+              type="text"
+              id="feedback-name"
+              name="name"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              required
+            />
+          </div>
 
-        <div class="form-group">
+          <div class="form-group">
             <label for="feedback-email">Email Address</label>
             <input
-                type="email"
-                id="feedback-email"
-                name="email"
-                placeholder="Enter your email address"
-                autocomplete="email"
-                required>
-        </div>
+              type="email"
+              id="feedback-email"
+              name="email"
+              placeholder="Enter your email address"
+              autocomplete="email"
+              required
+            />
+          </div>
 
-        <div class="form-group">
+          <div class="form-group">
             <label for="feedback-message">Your Feedback</label>
             <textarea
-                id="feedback-message"
-                name="message"
-                rows="6"
-                placeholder="Write your feedback here..."
-                required></textarea>
-        </div>
+              id="feedback-message"
+              name="message"
+              rows="6"
+              placeholder="Write your feedback here..."
+              required
+            ></textarea>
+          </div>
 
-        <button type="submit" class="btn" id="feedback-submit">
+          <button type="submit" class="btn" id="feedback-submit">
             Submit Feedback →
-        </button>
+          </button>
 
-        <p id="feedback-status" role="status" aria-live="polite"></p>
+          <p id="feedback-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
 
-    </form>
-
-
-</section>
-
-<section id="contact">
-
+      <section id="contact">
         <h2 class="title">Get In Touch</h2>
 
         <div class="contact-container">
+          <p class="contact-description">
+            I am always interested in learning opportunities, collaborations,
+            internships, and exciting projects. Feel free to contact me.
+          </p>
 
-            <p class="contact-description">
-                I am always interested in learning opportunities,
-                collaborations, internships, and exciting projects.
-
-                Feel free to contact me.
-            </p>
-
-            <div class="contact-details">
-
-                <div class="contact-card">
-                    <h3>Email</h3>
-                    <a href="mailto:kraj2630889@gmail.com">
-                        kraj2630889@gmail.com
-                    </a>
-                </div>
-
-                <div class="contact-card">
-                    <h3>GitHub</h3>
-                    <a href="https://github.com/kunalgoutam-web"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                        GitHub
-                    </a>       
-                </div>
-
-                <div class="contact-card">
-                    <h3>LinkedIn</h3>
-                    <a href="YOUR_LINKEDIN_PROFILE_URL"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                        Visit My LinkedIn
-                    </a>
-                </div>
-
+          <div class="contact-details">
+            <div class="contact-card">
+              <h3>Email</h3>
+              <a href="mailto:kraj2630889@gmail.com"> kraj2630889@gmail.com </a>
             </div>
 
-        </div>
-
-    </section>
-
-
-</main>
-
-    
-    <footer class="site-footer">
-
-        <div class="footer-content">
-
-            <h3>Kunal Goutam</h3>
-
-            <p>
-                AI & ML Student | Aspiring Software Engineer
-            </p>
-
-            <div class="footer-links">
-
-                <a href="https://github.com/kunalgoutam-web"
+            <div class="contact-card">
+              <h3>GitHub</h3>
+              <a
+                href="https://github.com/kunalgoutam-web"
                 target="_blank"
-                rel="noopener noreferrer">
-                    GitHub
-                </a>
-
-                <a href="mailto:kraj2630889@gmail.com">
-                    Email
-                </a>
-
-                <a href="#home">
-                    Back to Top ↑
-                </a>
-
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
             </div>
 
-            <p class="copyright">
-                © 2026 Kunal Goutam. All Rights Reserved.
-            </p>
+            <div class="contact-card">
+              <h3>LinkedIn</h3>
+              <a
+                href="YOUR_LINKEDIN_PROFILE_URL"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visit My LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
+    <footer class="site-footer">
+      <div class="footer-content">
+        <h3>Kunal Goutam</h3>
+
+        <p>AI & ML Student | Aspiring Software Engineer</p>
+
+        <div class="footer-links">
+          <a
+            href="https://github.com/kunalgoutam-web"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+
+          <a href="mailto:kraj2630889@gmail.com"> Email </a>
+
+          <a href="#home"> Back to Top ↑ </a>
         </div>
 
+        <p class="copyright">© 2026 Kunal Goutam. All Rights Reserved.</p>
+      </div>
     </footer>
-<button id="back-to-top" aria-label="Back to top">
-    ↑
-</button>
-<script src="js/script.js"></script>
-</body> 
+    <button id="back-to-top" aria-label="Back to top">↑</button>
+    <script src="js/script.js"></script>
+  </body>
 </html>
